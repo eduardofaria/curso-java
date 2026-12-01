@@ -48,7 +48,7 @@ public class DAO<E> {
     }
 
     public List<E> obterTodos(){
-        return this.obterTodos(10, 0)
+        return this.obterTodos(10, 0);
     }
 
     public List<E> obterTodos(int qtd, int deslocamento){//deslocamento = offset no SQL
